@@ -1,10 +1,10 @@
-# 📊 Student Scores Dataset Analysis
+# Student Scores Dataset Analysis
 
 This project focuses on analyzing student performance data using Google Colab. It demonstrates data cleaning, exploratory data analysis (EDA), and visualization techniques to extract meaningful insights from academic datasets.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 The goal of this project is to:
 - Understand patterns in student performance
@@ -14,7 +14,7 @@ The goal of this project is to:
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Python  
 - Google Colab  
@@ -24,7 +24,7 @@ The goal of this project is to:
 
 ---
 
-## 📈 Key Features
+## Key Features
 
 - Data cleaning and preprocessing  
 - Exploratory Data Analysis (EDA)  
@@ -33,13 +33,13 @@ The goal of this project is to:
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 The dataset contains student scores and related variables used to analyze academic performance. It is processed and analyzed within the notebook.
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Open the `.ipynb` file in Google Colab  
 2. Run the cells step-by-step  
@@ -47,7 +47,7 @@ The dataset contains student scores and related variables used to analyze academ
 
 ---
 
-## 📖 Purpose
+## Purpose
 
 This project is part of an academic and portfolio work to demonstrate foundational skills in data analysis and data visualization.
 
